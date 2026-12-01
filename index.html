@@ -4277,6 +4277,57 @@ body {
     transform: scale(1.08);
 }
 
+/* STEP 11 — REFINED PRODUCT SPACING */
+
+.product h3 {
+    margin-top: 20px;
+    margin-bottom: 14px;
+}
+
+.product .product-description {
+    margin-bottom: 20px;
+}
+
+.product-customization {
+    margin-top: 20px;
+    margin-bottom: 16px;
+}
+
+/* STEP 12 — DESKTOP LUXURY PRODUCT GRID */
+
+@media (min-width: 1100px) {
+
+    .products {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 26px;
+        max-width: 1700px;
+        margin: 0 auto;
+        padding: 25px;
+        align-items: stretch;
+    }
+
+    .products .product {
+        width: 100%;
+        margin: 0;
+        padding: 24px 18px;
+        min-width: 0;
+    }
+
+}
+
+/* STEP 13 — DESKTOP CUSTOMIZATION HEADING */
+
+@media (min-width: 1100px) {
+
+    .products .product-customization h4 {
+        font-size: clamp(15px, 1.15vw, 18px);
+        white-space: nowrap;
+        letter-spacing: 0;
+    }
+
+}
+
 </style>
 
 <link
