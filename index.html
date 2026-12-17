@@ -4359,7 +4359,7 @@ body {
     min-height: 215px;
 }
 
-
+}
 
 /* ==================================
    VEERUSH – PREMIUM DESIGN STUDIO
@@ -4890,6 +4890,108 @@ body {
     letter-spacing: 0.3px;
 }
 
+/* =====================================
+   THE VEERUSH — STEP 9
+   PREMIUM LUXURY FORM FIELDS
+===================================== */
+
+#design-studio .design-studio-card select,
+#design-studio .design-studio-card input:not([type="file"]),
+#design-studio .design-studio-card textarea {
+    background: #fffdfb;
+    border: 1px solid #dfcdbf;
+    border-radius: 13px;
+    color: #513744;
+    padding: 14px 16px;
+    transition: border-color 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+#design-studio .design-studio-card select:focus,
+#design-studio .design-studio-card input:not([type="file"]):focus,
+#design-studio .design-studio-card textarea:focus {
+    outline: none;
+    border-color: #9b526b;
+    box-shadow: 0 0 0 3px rgba(155, 82, 107, 0.12);
+}
+
+#design-studio .design-studio-card textarea {
+    line-height: 1.6;
+}
+
+#design-studio .design-studio-card select:hover,
+#design-studio .design-studio-card input:not([type="file"]):hover,
+#design-studio .design-studio-card textarea:hover {
+    border-color: #c5a16b;
+}
+
+
+
+/* =====================================
+   THE VEERUSH — STEP 10
+   PREMIUM LUXURY BUTTON EFFECTS
+===================================== */
+
+#design-studio .design-studio-card button {
+    border-radius: 13px;
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        background 0.25s ease,
+        border-color 0.25s ease;
+}
+
+#design-studio .design-studio-card button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 7px 18px rgba(113, 48, 71, 0.16);
+}
+
+#design-studio .design-studio-card button:active {
+    transform: translateY(0);
+    box-shadow: 0 3px 8px rgba(113, 48, 71, 0.12);
+}
+
+#design-studio .design-studio-card button:focus-visible {
+    outline: 2px solid #c5a16b;
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #design-studio .design-studio-card button {
+        transition: none;
+    }
+
+    #design-studio .design-studio-card button:hover {
+        transform: none;
+    }
+}
+
+
+/* =====================================
+   THE VEERUSH — STEP 11
+   PREMIUM LUXURY FORM ANIMATION
+===================================== */
+
+@keyframes veerushStudioFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+#design-studio .design-studio-card {
+    opacity: 1;
+    transform: none;
+}
+
+#design-studio .design-studio-card.veerush-animate {
+    animation: veerushStudioFadeIn 0.9s ease-out both;
+}
 
 
 </style>
@@ -7853,6 +7955,36 @@ timer = setTimeout(nextSlide, durations[0]);
   }, { once: true });
 })();
 </script>
+
+
+<script>
+    
+document.addEventListener("DOMContentLoaded", function () {
+    const card = document.querySelector(
+        "#design-studio .design-studio-card"
+    );
+
+    if (!card) return;
+
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        return;
+    }
+
+    const observer = new IntersectionObserver(function (entries, observer) {
+        entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("veerush-animate");
+                observer.unobserve(entry.target);
+            }
+        });
+    }, {
+        threshold: 0.15
+    });
+
+    observer.observe(card);
+});
+</script>
+
 
 </body>
 
