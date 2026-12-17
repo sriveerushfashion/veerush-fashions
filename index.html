@@ -4994,6 +4994,183 @@ body {
 }
 
 
+/* =====================================
+   THE VEERUSH — STEP 12
+   PREMIUM SECTION SPACING & ALIGNMENT
+===================================== */
+
+#design-studio .design-studio-card h3 {
+    margin-top: 26px;
+    margin-bottom: 16px;
+    line-height: 1.4;
+}
+
+#design-studio .design-studio-card select,
+#design-studio .design-studio-card textarea {
+    margin-bottom: 18px;
+}
+
+#design-studio .design-studio-card textarea {
+    min-height: 120px;
+}
+
+@media (max-width: 650px) {
+    #design-studio .design-studio-card h3 {
+        margin-top: 22px;
+        margin-bottom: 13px;
+    }
+
+    #design-studio .design-studio-card select,
+    #design-studio .design-studio-card textarea {
+        margin-bottom: 15px;
+    }
+}
+
+/* =====================================
+   THE VEERUSH — STEP 13
+   PREMIUM FORM FIELD INTERACTION
+===================================== */
+
+#design-studio .design-studio-card select,
+#design-studio .design-studio-card input:not([type="file"]),
+#design-studio .design-studio-card textarea {
+    transition:
+        border-color 0.25s ease,
+        box-shadow 0.25s ease,
+        background-color 0.25s ease;
+}
+
+#design-studio .design-studio-card select:hover,
+#design-studio .design-studio-card input:not([type="file"]):hover,
+#design-studio .design-studio-card textarea:hover {
+    border-color: #c5a16b;
+    background-color: #fffdfb;
+}
+
+#design-studio .design-studio-card select:focus,
+#design-studio .design-studio-card input:not([type="file"]):focus,
+#design-studio .design-studio-card textarea:focus {
+    border-color: #a77b45;
+    box-shadow: 0 0 0 3px rgba(197, 161, 107, 0.16);
+}
+
+/* =====================================
+   THE VEERUSH — STEP 14
+   PREMIUM FORM FIELD FOCUS EFFECT
+===================================== */
+
+#design-studio .design-studio-card select:focus-visible,
+#design-studio .design-studio-card input:not([type="file"]):focus-visible,
+#design-studio .design-studio-card textarea:focus-visible {
+    outline: 2px solid rgba(167, 123, 69, 0.45);
+    outline-offset: 3px;
+    border-color: #a77b45;
+    box-shadow:
+        0 0 0 4px rgba(197, 161, 107, 0.12),
+        0 5px 14px rgba(113, 48, 71, 0.07);
+}
+
+#design-studio .design-studio-card select,
+#design-studio .design-studio-card input:not([type="file"]),
+#design-studio .design-studio-card textarea {
+    caret-color: #762b45;
+}
+
+
+/* =====================================
+   THE VEERUSH — STEP 15
+   PREMIUM WHATSAPP BUTTON INTERACTION
+===================================== */
+
+#design-studio .studio-whatsapp-button {
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        filter 0.25s ease;
+}
+
+#design-studio .studio-whatsapp-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 9px 22px rgba(37, 211, 102, 0.30);
+    filter: brightness(1.04);
+}
+
+#design-studio .studio-whatsapp-button:active {
+    transform: translateY(0) scale(0.985);
+    box-shadow: 0 3px 9px rgba(37, 211, 102, 0.20);
+}
+
+#design-studio .studio-whatsapp-button:focus-visible {
+    outline: 2px solid #a77b45;
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #design-studio .studio-whatsapp-button {
+        transition: none;
+    }
+}
+
+/* =====================================
+   THE VEERUSH — STEP 16
+   PREMIUM PRODUCT & COLOUR SELECTION
+===================================== */
+
+/* Product dropdown */
+#design-studio #studio-product {
+    transition: border-color 0.25s ease,
+                box-shadow 0.25s ease,
+                background-color 0.25s ease;
+}
+
+#design-studio #studio-product:hover {
+    border-color: #c5a16b;
+    box-shadow: 0 4px 14px rgba(113, 48, 71, 0.08);
+}
+
+/* Colour buttons */
+#design-studio .studio-colour {
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease,
+                border-color 0.25s ease;
+}
+
+#design-studio .studio-colour:hover {
+    transform: translateY(-4px);
+    border-color: #c5a16b;
+    box-shadow: 0 7px 16px rgba(113, 48, 71, 0.13);
+}
+
+#design-studio .studio-colour:active {
+    transform: scale(0.96);
+}
+
+#design-studio .studio-colour:focus-visible {
+    outline: 2px solid #a77b45;
+    outline-offset: 4px;
+}
+
+/* Colour circles */
+#design-studio .colour-circle {
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+#design-studio .studio-colour:hover .colour-circle {
+    transform: scale(1.12);
+    box-shadow: 0 2px 7px rgba(0, 0, 0, 0.16);
+}
+
+/* Reduced motion accessibility */
+@media (prefers-reduced-motion: reduce) {
+    #design-studio #studio-product,
+    #design-studio .studio-colour,
+    #design-studio .colour-circle {
+        transition: none;
+    }
+}
+
+
 </style>
 
 <link
@@ -7958,7 +8135,7 @@ timer = setTimeout(nextSlide, durations[0]);
 
 
 <script>
-    
+
 document.addEventListener("DOMContentLoaded", function () {
     const card = document.querySelector(
         "#design-studio .design-studio-card"
