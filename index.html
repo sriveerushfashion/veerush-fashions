@@ -5170,6 +5170,251 @@ body {
     }
 }
 
+/* =====================================
+   THE VEERUSH — STEP 17
+   PREMIUM FABRIC SELECTION HIGHLIGHT
+===================================== */
+
+#design-studio .studio-fabric {
+    transition: transform 0.25s ease,
+                background-color 0.25s ease,
+                border-color 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+#design-studio .studio-fabric:hover {
+    transform: translateY(-2px);
+    border-color: #a77b45;
+    box-shadow: 0 4px 10px rgba(139, 58, 75, 0.12);
+}
+
+#design-studio .studio-fabric.selected {
+    background: #f8edf0;
+    border-color: #a76c48;
+    box-shadow: 0 0 0 3px rgba(181, 138, 80, 0.16);
+    transform: translateY(-2px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #design-studio .studio-fabric {
+        transition: none;
+    }
+
+    #design-studio .studio-fabric:hover,
+    #design-studio .studio-fabric.selected {
+        transform: none;
+    }
+}
+
+/* =====================================
+   THE VEERUSH — STEP 18
+   PREMIUM SELECTED FABRIC TEXT EFFECT
+===================================== */
+
+#design-studio .studio-fabric.selected {
+    color: #762b45;
+    font-weight: 800;
+}
+
+#design-studio .studio-fabric:hover {
+    color: #762b45;
+}
+
+
+/* =====================================
+   THE VEERUSH — STEP 19
+   PREMIUM FABRIC SELECTION ANIMATION
+===================================== */
+
+@keyframes veerushFabricSelect {
+    0% {
+        transform: scale(0.96);
+        opacity: 0.75;
+    }
+    60% {
+        transform: scale(1.04);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+#design-studio .studio-fabric.selected {
+    animation: veerushFabricSelect 0.35s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #design-studio .studio-fabric.selected {
+        animation: none;
+    }
+}
+
+/* =====================================
+   THE VEERUSH — STEP 20
+   PREMIUM FABRIC BUTTON SHADOW
+===================================== */
+
+#design-studio .studio-fabric {
+    box-shadow: 0 2px 6px rgba(91, 35, 52, 0.05);
+}
+
+#design-studio .studio-fabric.selected {
+    box-shadow:
+        0 4px 12px rgba(91, 35, 52, 0.10),
+        0 0 0 3px rgba(181, 138, 80, 0.14);
+}
+
+/* =====================================
+   THE VEERUSH — STEP 21
+   PREMIUM FABRIC BUTTON BORDER DETAIL
+===================================== */
+
+#design-studio .studio-fabric {
+    border: 1px solid rgba(167, 123, 69, 0.30);
+}
+
+#design-studio .studio-fabric:hover {
+    border-color: #a77b45;
+}
+
+#design-studio .studio-fabric.selected {
+    border: 1px solid #a76c48;
+}
+
+/* =====================================
+   THE VEERUSH — STEP 22
+   PREMIUM FABRIC BUTTON SPACING
+===================================== */
+
+#design-studio .studio-fabric-options {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    column-gap: 14px;
+    row-gap: 12px;
+}
+
+/* =====================================
+   THE VEERUSH — STEP 23
+   PREMIUM FABRIC BUTTON HOVER GLOW
+===================================== */
+
+#design-studio .studio-fabric:hover {
+    border-color: #c5a16b;
+    box-shadow:
+        0 4px 12px rgba(167, 123, 69, 0.16),
+        0 0 8px rgba(197, 161, 107, 0.12);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #design-studio .studio-fabric:hover {
+        transform: none;
+    }
+}
+
+/* =====================================
+   THE VEERUSH — STEP 24
+   PREMIUM FABRIC BUTTON TEXT ENHANCEMENT
+===================================== */
+
+#design-studio .studio-fabric {
+    font-family: Georgia, serif;
+    letter-spacing: 0.2px;
+    font-weight: 600;
+}
+
+#design-studio .studio-fabric.selected {
+    color: #762b45;
+    font-weight: 700;
+}
+
+/* =====================================
+   THE VEERUSH — STEP 25
+   PREMIUM FABRIC BUTTON PRESS EFFECT
+===================================== */
+
+#design-studio .studio-fabric:active {
+    transform: scale(0.96);
+    box-shadow: 0 1px 4px rgba(91, 35, 52, 0.12);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #design-studio .studio-fabric:active {
+        transform: none;
+    }
+}
+
+
+/* =====================================
+   THE VEERUSH — STEP 26
+   PREMIUM COLOUR SELECTION ANIMATION
+===================================== */
+
+@keyframes veerushColourSelect {
+    0% {
+        transform: scale(0.88);
+        box-shadow: 0 0 0 rgba(197, 161, 107, 0);
+    }
+
+    50% {
+        transform: scale(1.10);
+        box-shadow: 0 0 18px rgba(197, 161, 107, 0.55);
+    }
+
+    100% {
+        transform: scale(1);
+        box-shadow: 0 0 8px rgba(197, 161, 107, 0.20);
+    }
+}
+
+#design-studio .studio-colour.selected {
+    animation: veerushColourSelect 0.65s ease-out;
+    position: relative;
+    z-index: 2;
+}
+
+
+/* =====================================
+   THE VEERUSH — STEP 27
+   PREMIUM DESIGN SUMMARY HIGHLIGHT
+===================================== */
+
+#design-studio .studio-summary {
+    transition:
+        border-color 0.3s ease,
+        box-shadow 0.3s ease,
+        background 0.3s ease;
+}
+
+#design-studio .studio-summary:hover {
+    border-color: #c5a16b;
+    box-shadow:
+        0 8px 24px rgba(91, 35, 52, 0.08),
+        0 0 12px rgba(197, 161, 107, 0.12);
+}
+
+/* =====================================
+   THE VEERUSH — STEP 28
+   PREMIUM FORM FIELD STYLING
+===================================== */
+
+#design-studio .design-studio-card select,
+#design-studio .design-studio-card textarea,
+#design-studio .design-studio-card input:not([type="file"]) {
+    transition:
+        border-color 0.25s ease,
+        box-shadow 0.25s ease,
+        background-color 0.25s ease;
+}
+
+#design-studio .design-studio-card select:hover,
+#design-studio .design-studio-card textarea:hover,
+#design-studio .design-studio-card input:not([type="file"]):hover {
+    border-color: #c5a16b;
+    background-color: #fffdfb;
+}
 
 </style>
 
